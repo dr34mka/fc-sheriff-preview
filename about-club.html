@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>О клубе — FC Sheriff Preview</title>
+  <link rel="stylesheet" href="./build/assets/home-styles-CcUD7o1b.css">
+  
+  <link rel="stylesheet" href="./build/assets/about-CY5P_dyx.css">
+  <style>
+    .preview-bar {
+      position: fixed; z-index: 9999; bottom: 12px; right: 12px;
+      display: flex; gap: 6px; align-items: center;
+      padding: 6px 10px; border-radius: 999px;
+      background: rgba(15, 17, 21, 0.9); border: 1px solid rgba(255,255,255,0.18);
+      font: 500 12px/1 ui-monospace, monospace; color: #f7f8f8;
+      backdrop-filter: blur(8px);
+    }
+    .preview-bar a { color: #f7f8f8; text-decoration: none; padding: 3px 6px; border-radius: 999px; }
+    .preview-bar a.is-active { background: #f5c400; color: #0a0a0a; font-weight: 700; }
+  </style>
+</head>
+<body class="site-body home-body about-body">
+  <main id="main-content" class="site-main about-page">
+    <section class="about-hero" data-screen-hero>
+      <div class="about-hero__media">
+        <img class="about-hero__image" src="./images/about/hero-1600.webp" alt="">
+      </div>
+      <nav class="about-breadcrumbs" aria-label="breadcrumbs">
+        <ol>
+          <li><a href="./">Главная</a></li>
+          <li aria-hidden="true">/</li>
+          <li aria-current="page">О клубе</li>
+        </ol>
+      </nav>
+      <h1 class="about-hero__title">О клубе</h1>
+    </section>
+
+    <section class="about-intro" aria-labelledby="about-intro-title">
+      <div class="about-intro__header">
+        <h2 id="about-intro-title" class="about-section-title">О футбольном клубе «Шериф»</h2>
+        <a class="home-nav-cta home-nav-cta--tickets about-intro__link" href="#video">
+          <span>История клуба</span>
+          <img src="./images/home/arrow-right.svg" alt="" aria-hidden="true" width="24" height="24">
+        </a>
+      </div>
+      <div class="about-intro__content">
+        <p><span class="about-intro__motto">«UBI CONCORDIA — IBI VICTORIA» означает «Где согласие, там победа».</span><br>Этот девиз отражает главный принцип «Шерифа»: только вместе можно добиваться больших результатов.</p>
+        <p>Каждая победа клуба становится результатом общей работы футболистов, тренеров, сотрудников и руководства. Всех объединяют любовь к футболу и стремление двигаться вперед.</p>
+        <p>Болельщики являются двенадцатым игроком команды. Их поддержка придает «Шерифу» силы и помогает уверенно играть как дома, так и на выезде.</p>
+        <p>Клуб развивает футбол в регионе, воспитывает молодых игроков и стремится к новым достижениям, чтобы каждая игра дарила болельщикам яркие эмоции.</p>
+      </div>
+    </section>
+
+    <section id="video" class="about-video" aria-label="Видео о ФК «Шериф»">
+      <a class="about-video__play" href="https://www.youtube.com/watch?v=2Doh8vSEckA" target="_blank" rel="noopener">
+        <img class="about-video__poster" src="./images/about/video-poster.webp" alt="" width="1280" height="720">
+        <svg class="about-video__icon" width="80" height="80" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+          <path fill-rule="evenodd" clip-rule="evenodd" d="M65.0333 39.8123L23.3333 13.333V66.2916L65.0333 39.8123Z" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+      </a>
+    </section>
+  </main>
+
+  <div class="preview-bar">
+    <a href="./">← Все</a>
+    <a href="./about-club.html" class="is-active">RU</a>
+    <a href="./about-club-en.html" class="">EN</a>
+    <a href="./about-club-ro.html" class="">RO</a>
+  </div>
+</body>
+</html>
